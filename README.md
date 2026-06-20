@@ -1,26 +1,34 @@
 # TerraCapture Inc. 🌍🚀
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Deployment-emerald?style=for-the-badge&logo=vercel)](https://terracapture-inc100.vercel.app/)
+[![Open Source Initiative](https://img.shields.io/badge/Open_Source-Initiative-emerald?style=for-the-badge&logo=opensourceinitiative)](https://terracapture-inc100.vercel.app/)
+[![Live Deployment](https://img.shields.io/badge/Live_Deployment-Access_Portal-cyan?style=for-the-badge&logo=vercel)](https://terracapture-inc100.vercel.app/)
 
-TerraCapture Inc. is a cutting-edge prototype for an autonomous "Fleet-as-a-Service" (FaaS) company. It showcases an immersive web interface designed to let users deploy and manage a synchronized fleet of autonomous drones, satellites, rovers, and marine gliders to harvest ultra-high-resolution data from anywhere on the planet.
+**TerraCapture Inc.** is an open-source company pioneering the "Fleet-as-a-Service" (FaaS) industry. We provide businesses, researchers, and defense organizations with a synchronized, open-source platform to deploy and manage autonomous fleets of drones, satellites, rovers, and marine gliders. 
 
-## 🔗 Live Deployment
-**Experience the live prototype here:** [https://terracapture-inc100.vercel.app/](https://terracapture-inc100.vercel.app/)
+Our mission is to democratize access to ultra-high-resolution physical world data—anywhere on the planet, on demand.
 
-## ✨ Key Features
-- **Dynamic Mission Planner Simulation**: Users can select geographic target zones, equip custom sensor payloads (LiDAR, SAR, Thermal, etc.), and calculate estimated costs. Features a simulated real-time fleet dispatch terminal.
-- **Global Telemetry Feed**: A mock real-time dashboard displaying active automated missions, encrypted data pipelines, and target vehicle statistics.
-- **Interactive Sensor Visualizer**: Toggle between optical, thermal, and LiDAR sensor views to see how the autonomous fleet captures the exact same target through different technological lenses.
-- **Fleet Architecture Showcase**: 3D-styled interactive component highlighting the various vehicles in the autonomous fleet (AeroScout Drones, EchoSat Satellites, RoverX Crawlers).
-- **Interactive UI & Micro-animations**: Built with fluid glassmorphism, dynamic glowing gradients, and responsive interactive button states via a custom global toast notification system.
+## 🔗 Live Operations Portal
+**Access the official open-source fleet deployment portal here:** [https://terracapture-inc100.vercel.app/](https://terracapture-inc100.vercel.app/)
+
+## ✨ Our Core Services
+As an open-source company, we believe that the infrastructure for global data collection should be transparent, accessible, and community-driven. Our platform provides the following core services:
+
+- **Automated Mission Planning**: An interactive interface to select geographic target zones, equip custom sensor payloads (LiDAR, SAR, Hyperspectral, Thermal), and generate instant cost estimations for autonomous fleet deployment.
+- **Global Telemetry Integration**: A real-time dashboard displaying active automated missions, encrypted data pipelines, and target vehicle telemetry metrics.
+- **Multi-Layer Sensor Arrays**: Switch seamlessly between optical, thermal, and LiDAR sensor views to analyze target topographies through different technological lenses.
+- **Open Fleet Architecture**: A transparent, robust hardware ecosystem featuring AeroScout Drones, EchoSat Micro-Satellites, and RoverX Crawlers, all managed through a unified software mesh.
+
+## 🤝 Open Source Commitment
+At TerraCapture, we build in the open. Our entire frontend command-and-control portal is available for developers to audit, extend, and deploy. Whether you are running a localized agricultural survey swarm or a global maritime defense tracking grid, our open-source tools provide the flexible foundation you need.
 
 ## 🛠️ Technology Stack
+Our portal is built using high-performance, modern open-source technologies:
 - **Framework**: [React 18](https://react.dev/) + [Vite](https://vitejs.dev/)
 - **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **Languages**: TypeScript, HTML, standard CSS
 
-## 🚀 Getting Started Locally
+## 🚀 Run the Portal Locally
 
 1. **Clone the repository:**
    ```bash
@@ -33,14 +41,14 @@ TerraCapture Inc. is a cutting-edge prototype for an autonomous "Fleet-as-a-Serv
    npm install
    ```
 
-3. **Run the development server:**
+3. **Initialize the local dispatch server:**
    ```bash
    npm run dev
    ```
-   The application will be available at `http://localhost:5173`.
+   The portal will be accessible locally at `http://localhost:5173`.
 
-4. **Build for production:**
+4. **Build for production deployment:**
    ```bash
    npm run build
    ```
-   *Note: This project utilizes `vite-plugin-singlefile` to bundle the entire application into a single, highly optimized `index.html` file inside the `dist` folder.*
+   *Our build process utilizes `vite-plugin-singlefile` to bundle the entire command center into a single, highly optimized `index.html` payload for instantaneous edge deployment.*
